@@ -1,0 +1,8 @@
+Raw sales rows: 32,675
+Removed 640 duplicate rows
+Fixed mixed date formats; dropped 0 unparseable dates
+Quantity: 639 missing + 55 invalid values replaced with median (4)
+480 missing customer_id set to 0 (walk-in customer)
+Standardised text (strip + title case) in product, category and city columns
+Clean sales rows: 32,035
+Added columns: revenue, total_cost, profit, year, month, quarter, weekday, is_loss

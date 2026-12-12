@@ -1,0 +1,27 @@
+product_id,product_name,category,cost_price,unit_price
+1,Rice 5Kg,Grocery,98.0,115.8
+2,Wheat Flour 5Kg,Grocery,701.0,916.61
+3,Cooking Oil 1L,Grocery,95.0,102.43
+4,Sugar 1Kg,Grocery,633.0,849.92
+5,Tea 500G,Grocery,667.0,857.64
+6,Pulses 1Kg,Grocery,689.0,749.93
+7,Shampoo,Personal Care,758.0,880.22
+8,Soap Pack,Personal Care,416.0,552.46
+9,Toothpaste,Personal Care,707.0,916.86
+10,Face Wash,Personal Care,586.0,693.25
+11,Hair Oil,Personal Care,416.0,506.01
+12,Notebook,Stationery,219.0,234.14
+13,Pen Pack,Stationery,775.0,960.61
+14,Marker Set,Stationery,748.0,955.51
+15,Calculator,Stationery,636.0,853.01
+16,File Folder,Stationery,331.0,436.24
+17,Usb Cable,Electronics,616.0,682.77
+18,Earphones,Electronics,704.0,837.77
+19,Power Bank,Electronics,458.0,502.1
+20,Bulb Led,Electronics,58.0,72.79
+21,Extension Board,Electronics,831.0,1113.75
+22,Detergent 1Kg,Household,675.0,774.73
+23,Dish Wash,Household,816.0,971.75
+24,Floor Cleaner,Household,346.0,382.97
+25,Broom,Household,427.0,509.29
+26,Storage Box,Household,134.0,149.82

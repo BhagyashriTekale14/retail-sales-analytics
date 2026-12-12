@@ -1,0 +1,8 @@
+KEY NUMBERS
+Total revenue : 75,602,185
+Total profit  : 8,612,044  (margin 11.4%)
+Total orders  : 32,035
+Best category : Stationery (profit 2,272,135)
+Lowest-profit product : Notebook (profit -14,102)
+Top store     : Pune Camp (revenue 21,007,253)
+Margin at 0% discount : 18.4%   | at 25% discount : -9.2%
